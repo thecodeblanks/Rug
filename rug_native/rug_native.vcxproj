@@ -29,26 +29,26 @@
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|Win32'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>true</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
     <ConfigurationType>DynamicLibrary</ConfigurationType>
     <UseDebugLibraries>false</UseDebugLibraries>
-    <PlatformToolset>v143</PlatformToolset>
+    <PlatformToolset>v145</PlatformToolset>
     <WholeProgramOptimization>true</WholeProgramOptimization>
     <CharacterSet>Unicode</CharacterSet>
   </PropertyGroup>
@@ -219,12 +219,30 @@
     <None Include="shaders\common.hlsli" />
   </ItemGroup>
   <ItemGroup>
-    <FxCompile Include="shaders\cloth_vs.hlsl"><ShaderType>Vertex</ShaderType><EntryPointName>VSMain</EntryPointName></FxCompile>
-    <FxCompile Include="shaders\cloth_ps.hlsl"><ShaderType>Pixel</ShaderType><EntryPointName>PSMain</EntryPointName></FxCompile>
-    <FxCompile Include="shaders\shadow_vs.hlsl"><ShaderType>Vertex</ShaderType><EntryPointName>ShadowVS</EntryPointName></FxCompile>
-    <FxCompile Include="shaders\shadow_ps.hlsl"><ShaderType>Pixel</ShaderType><EntryPointName>ShadowPS</EntryPointName></FxCompile>
-    <FxCompile Include="shaders\floor_vs.hlsl"><ShaderType>Vertex</ShaderType><EntryPointName>FloorVS</EntryPointName></FxCompile>
-    <FxCompile Include="shaders\floor_ps.hlsl"><ShaderType>Pixel</ShaderType><EntryPointName>FloorPS</EntryPointName></FxCompile>
+    <FxCompile Include="shaders\cloth_vs.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <EntryPointName>VSMain</EntryPointName>
+    </FxCompile>
+    <FxCompile Include="shaders\cloth_ps.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <EntryPointName>PSMain</EntryPointName>
+    </FxCompile>
+    <FxCompile Include="shaders\shadow_vs.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <EntryPointName>ShadowVS</EntryPointName>
+    </FxCompile>
+    <FxCompile Include="shaders\shadow_ps.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <EntryPointName>ShadowPS</EntryPointName>
+    </FxCompile>
+    <FxCompile Include="shaders\floor_vs.hlsl">
+      <ShaderType>Vertex</ShaderType>
+      <EntryPointName>FloorVS</EntryPointName>
+    </FxCompile>
+    <FxCompile Include="shaders\floor_ps.hlsl">
+      <ShaderType>Pixel</ShaderType>
+      <EntryPointName>FloorPS</EntryPointName>
+    </FxCompile>
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
