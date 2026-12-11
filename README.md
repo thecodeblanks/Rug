@@ -4,11 +4,19 @@ Sweep your desktop under the rug. A heavy wool rug lies on top of your desktop i
 
 [Türkçe için aşağı inin](#türkçe)
 
+<a href="https://buymeacoffee.com/codeblanks"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy CodeBlanks a coffee" height="50"></a>
+
 ![Rug demo](docs/demo.gif)
 
 Thanks to [Terkel](https://x.com/terkelg) for the inspiration.
 
 This is a Windows port of [Rug for macOS](https://t.me/prompt_design) by Artem. The original app is the idea and the reference for the physics, lighting and settings. The Windows version is a new implementation, see [Credits](#credits).
+
+## Support the Windows port
+
+If Rug for Windows made you smile, [star this repository](https://github.com/thecodeblanks/Rug) or [buy CodeBlanks a coffee](https://buymeacoffee.com/codeblanks). It helps keep the port going.
+
+<a href="https://buymeacoffee.com/codeblanks"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy CodeBlanks a coffee" height="50"></a>
 
 ## Download
 
@@ -104,6 +112,12 @@ Masaüstünüzü halının altına süpürün. Ağır bir yün halı masaüstü 
 Bu proje, Artem'in macOS için yaptığı [Rug](https://t.me/prompt_design) uygulamasının Windows sürümüdür. Orijinal uygulama fikrin ve fizik, ışık ile ayarların referansıdır. Windows sürümü baştan yazılmış yeni bir uygulamadır, bkz. [Teşekkür](#teşekkür).
 
 Fikir için [Terkel](https://x.com/terkelg)'e teşekkür ederiz.
+
+### Windows sürümüne destek olun
+
+Rug for Windows hoşunuza gittiyse [bu repoya yıldız verin](https://github.com/thecodeblanks/Rug) ya da [CodeBlanks'e bir kahve ısmarlayın](https://buymeacoffee.com/codeblanks). Windows sürümünün gelişmeye devam etmesine yardım eder.
+
+<a href="https://buymeacoffee.com/codeblanks"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="CodeBlanks'e bir kahve ısmarla" height="50"></a>
 
 ### İndir
 
