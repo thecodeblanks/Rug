@@ -34,7 +34,7 @@ winget install --id Microsoft.DotNet.DesktopRuntime.8 --architecture x64 -e
 
 ## Build
 
-You need Visual Studio 2022 (or newer) with the **.NET desktop development** and **Desktop development with C++** workloads, plus the [.NET 8 SDK](https://dotnet.microsoft.com/download).
+You need Visual Studio 2026 (or newer; the native project uses the v145 toolset) with the **.NET desktop development** and **Desktop development with C++** workloads, plus the [.NET 8 SDK](https://dotnet.microsoft.com/download).
 
 1. Open `Rug.slnx`.
 2. Set the configuration to **Release | x64**.
@@ -135,7 +135,7 @@ winget install --id Microsoft.DotNet.DesktopRuntime.8 --architecture x64 -e
 
 ### Derleme
 
-Visual Studio 2022 (veya daha yeni), **.NET desktop development** ve **Desktop development with C++** iş yüklerine ihtiyacınız var. Ayrıca [.NET 8 SDK](https://dotnet.microsoft.com/download) gerekir.
+Visual Studio 2026 (veya daha yeni; native proje v145 araç setini kullanıyor), **.NET desktop development** ve **Desktop development with C++** iş yüklerine ihtiyacınız var. Ayrıca [.NET 8 SDK](https://dotnet.microsoft.com/download) gerekir.
 
 1. `Rug.slnx` dosyasını açın.
 2. Yapılandırmayı **Release | x64** yapın.
